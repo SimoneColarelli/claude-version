@@ -6,12 +6,12 @@ Yogis Studio Yoga e uno spazio di pratica a L'Aquila, in Via Monte Matese. Il si
 
 ## Pagine principali
 
-- [Home](https://www.studioyogis.it/)
-- [Lo studio](https://www.studioyogis.it/studio/)
-- [Corsi](https://www.studioyogis.it/corsi/)
-- [Orari e prezzi](https://www.studioyogis.it/orari/)
-- [Yogis Online](https://www.studioyogis.it/online/)
-- [Regolamento](https://www.studioyogis.it/regolamento/)
+- [Home](https://studioyogis.it/)
+- [Lo studio](https://studioyogis.it/studio/)
+- [Corsi](https://studioyogis.it/corsi/)
+- [Orari e prezzi](https://studioyogis.it/orari/)
+- [Yogis Online](https://studioyogis.it/online/)
+- [Regolamento](https://studioyogis.it/regolamento/)
 
 ## Contatti
 

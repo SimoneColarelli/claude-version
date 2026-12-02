@@ -96,6 +96,6 @@ Due file di configurazione dentro `public/` vengono letti da Cloudflare e non so
 - `_redirects`: redirect 301 dai vecchi URL del sito precedente e dalle vecchie pagine `.html`;
 - `_headers`: durata della cache del browser per immagini, font, CSS e JavaScript. Dopo ogni modifica a CSS o JavaScript aggiornare il parametro `?v=` nei tag che li richiamano.
 
-Gli URL pubblici del sito sono `/`, `/studio/`, `/corsi/`, `/online/` e `/orari/`. Il dominio principale è `https://www.studioyogis.it`, lo stesso usato nei tag canonical e nella sitemap. Non ripristinare i vecchi file `studio.html`, `corsi.html`, `online.html` e `orari.html`.
+Gli URL pubblici del sito sono `/`, `/studio/`, `/corsi/`, `/online/` e `/orari/`. Il dominio principale è `https://studioyogis.it` (senza `www`), lo stesso usato nei tag canonical, Open Graph, dati strutturati, `robots.txt`, `llms.txt` e nella sitemap. Cloudflare reindirizza `www.studioyogis.it` e tutte le richieste HTTP verso questo dominio in HTTPS. Non ripristinare i vecchi file `studio.html`, `corsi.html`, `online.html` e `orari.html`.
 
 Se un JSON è irraggiungibile o non valido, il sito non mostra dati potenzialmente obsoleti per quella sezione e registra il motivo nella console del browser. Gli altri archivi validi continuano a funzionare in modo indipendente.
